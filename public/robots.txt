@@ -1,3 +1,40 @@
+# Robots.txt for Trip B Varkala (https://tripbvarkala.com)
+# Note: /credits/ uses <meta name="robots" content="noindex, follow"> and is left crawlable
+# so search engines can read the noindex directive cleanly.
+
 User-agent: *
 Allow: /
-Sitemap: https://www.example.com/sitemap.xml
+
+# Major search and AI search crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://tripbvarkala.com/sitemap.xml
+# AI / LLM Context:
+# https://tripbvarkala.com/llms.txt
+# https://tripbvarkala.com/llm.txt
+# https://tripbvarkala.com/llms-full.txt

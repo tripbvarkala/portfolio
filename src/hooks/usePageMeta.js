@@ -1,10 +1,16 @@
 import { useEffect } from 'react';
-import { site, picks } from '../data/site';
+import { site } from '../data/site';
+import { buildJsonLd, getRouteMeta } from '../data/seo';
 
-export default function usePageMeta({ title, desc, path }) {
+export default function usePageMeta({ title, desc, path, robots }) {
   useEffect(() => {
-    document.title = title;
-    const url = site.domain + path;
+    const meta = getRouteMeta(path, {
+      ...(title ? { title } : {}),
+      ...(desc ? { desc } : {}),
+      ...(robots ? { robots } : {}),
+    });
+
+    document.title = meta.title;
 
     const setMeta = (attr, key, content) => {
       let el = document.head.querySelector(`meta[${attr}="${key}"]`);
@@ -13,15 +19,29 @@ export default function usePageMeta({ title, desc, path }) {
         el.setAttribute(attr, key);
         document.head.appendChild(el);
       }
-      el.setAttribute('content', content);
+      el.setAttribute('content', String(content));
     };
 
-    setMeta('name', 'description', desc);
+    setMeta('name', 'description', meta.desc);
+    setMeta('name', 'robots', meta.robots);
+
     setMeta('property', 'og:type', 'website');
-    setMeta('property', 'og:title', title);
-    setMeta('property', 'og:description', desc);
-    setMeta('property', 'og:url', url);
-    setMeta('property', 'og:image', picks.cliff.src);
+    setMeta('property', 'og:site_name', site.name);
+    setMeta('property', 'og:locale', 'en_IN');
+    setMeta('property', 'og:title', meta.title);
+    setMeta('property', 'og:description', meta.desc);
+    setMeta('property', 'og:url', meta.url);
+    setMeta('property', 'og:image', meta.ogImageUrl);
+    setMeta('property', 'og:image:width', meta.ogImageWidth);
+    setMeta('property', 'og:image:height', meta.ogImageHeight);
+    setMeta('property', 'og:image:type', meta.ogImageType);
+    setMeta('property', 'og:image:alt', meta.ogImageAlt);
+
+    setMeta('name', 'twitter:card', 'summary_large_image');
+    setMeta('name', 'twitter:title', meta.title);
+    setMeta('name', 'twitter:description', meta.desc);
+    setMeta('name', 'twitter:image', meta.ogImageUrl);
+    setMeta('name', 'twitter:image:alt', meta.ogImageAlt);
 
     let canonical = document.head.querySelector('link[rel="canonical"]');
     if (!canonical) {
@@ -29,7 +49,7 @@ export default function usePageMeta({ title, desc, path }) {
       canonical.setAttribute('rel', 'canonical');
       document.head.appendChild(canonical);
     }
-    canonical.setAttribute('href', url);
+    canonical.setAttribute('href', meta.url);
 
     let ld = document.head.querySelector('script[type="application/ld+json"]');
     if (!ld) {
@@ -37,23 +57,6 @@ export default function usePageMeta({ title, desc, path }) {
       ld.setAttribute('type', 'application/ld+json');
       document.head.appendChild(ld);
     }
-    ld.textContent = JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'TravelAgency',
-      name: site.name,
-      url: site.domain,
-      telephone: site.phone,
-      hasMap: site.mapsUrl,
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress: 'Thiruvambadi Rd, Kurakkanni',
-        addressLocality: 'Varkala',
-        addressRegion: 'Kerala',
-        postalCode: '695141',
-        addressCountry: 'IN',
-      },
-      areaServed: 'Varkala, Kerala',
-      description: desc,
-    });
-  }, [title, desc, path]);
+    ld.textContent = JSON.stringify(buildJsonLd(meta));
+  }, [title, desc, path, robots]);
 }

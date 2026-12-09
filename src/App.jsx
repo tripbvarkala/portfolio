@@ -8,7 +8,7 @@ import ContactPage from './pages/ContactPage';
 import ServicePage from './pages/ServicePage';
 import CreditsPage from './pages/CreditsPage';
 
-function AppRoutes() {
+export function AppRoutes() {
   const appRef = useRef(null);
   usePageMotion(appRef);
 

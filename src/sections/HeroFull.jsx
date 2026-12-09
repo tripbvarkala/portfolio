@@ -59,7 +59,8 @@ export default function HeroFull({
           )}
         </div>
         <h1 className="hero-full__brand-wrap">
-          <SmartLink ref={brandRef} className="hero-full__brand is-split" to={href} aria-label={title}>
+          <SmartLink ref={brandRef} className="hero-full__brand is-split" to={href}>
+            <span className="sr-only">{title}</span>
             {chars.map((ch, idx) =>
               ch === ' ' ? (
                 ' '

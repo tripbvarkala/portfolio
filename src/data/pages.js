@@ -151,7 +151,7 @@ export const aboutPageData = {
   service: 'general',
   button: 'Get in Touch',
   title: 'About Us | Trip B Varkala',
-  desc: 'Who we are, what we offer and our connection with Varkala.',
+  desc: 'Who we are, what we offer and our connection with Varkala: budget stays near North Cliff, surf lessons, Hatha yoga, mangrove kayaking, and scooter rentals.',
   hero: {
     kicker: 'About Us',
     title: 'Rooted by\nthe Sea',
@@ -250,7 +250,7 @@ export const contactPageData = {
   service: 'general',
   button: 'Chat on WhatsApp',
   title: 'Contact | Trip B Varkala',
-  desc: 'Chat with Trip B Varkala on WhatsApp, find us on the map and follow us on social media.',
+  desc: `Chat with Trip B Varkala on WhatsApp (${site.phone}), find us at Thiruvambadi Rd, Kurakkanni, Varkala on the map, and send a quick trip enquiry.`,
   hero: {
     kicker: 'Contact',
     title: 'Let’s Plan It\nTogether',

@@ -1,0 +1,28 @@
+# Trip B Varkala
+
+> Local travel and coastal experience coordinator in Varkala, Kerala, India, bringing together budget rooms near North Cliff, surf coaching and board rentals, Traditional Hatha Yoga, Paravoor backwater and mangrove kayaking, and scooter and bike rentals — all planned directly on WhatsApp with no online payment or checkout.
+
+- Website: https://tripbvarkala.com/
+- Phone & WhatsApp: +91 79073 32514 (https://wa.me/917907332514)
+- Address: Thiruvambadi Rd, Kurakkanni, Varkala, Kerala 695141, India
+- Google Maps: https://maps.app.goo.gl/EwdFF2QYMYo2bZpA9?g_st=aw
+- Full structured guide: https://tripbvarkala.com/llms-full.txt
+
+## Main Pages
+
+- [Home](https://tripbvarkala.com/): Overview of Varkala experiences, daily coastal rhythm, gallery, guest stories, and direct WhatsApp trip planning.
+- [About Us](https://tripbvarkala.com/about/): Story, local roots, mission, and overview of all Varkala services.
+- [Contact](https://tripbvarkala.com/contact/): WhatsApp enquiry form, phone contact (+91 79073 32514), Thiruvambadi Rd address, and embedded Google Map.
+
+## Experiences & Services
+
+- [Rooms & Stays in Varkala](https://tripbvarkala.com/stays/): Standard Double Rooms 500 meters from North Cliff and the beach with A/C, hot water, complimentary Wi-Fi, dedicated parking, and nearby attractions.
+- [Surfing in Varkala](https://tripbvarkala.com/surfing/): Beginner (4:1 student-to-instructor ratio) and intermediate surf lessons plus surfboard rentals, with daily slots at 7:30 AM, 9:30 AM, and 4:30 PM, gear included, and Varkala pick-up.
+- [Paravoor Backwater & Mangrove Kayaking](https://tripbvarkala.com/kayaking/): Beginner and non-swimmer friendly guided mangrove kayaking, traditional country boat trips (1.5–2 hours), and speedboat rides across Paravoor Lake and Kappil.
+- [Traditional Hatha Yoga in Varkala](https://tripbvarkala.com/yoga/): Daily drop-in classes at North Cliff (8:00 AM Morning Asana & Alignment, 4:30 PM Evening Flow & Relaxation) and private 1-hour Pranayama, Meditation, and Classical Yoga Philosophy sessions guided by Master Sunil Kumar (32 years experience).
+- [Scooter & Bike Rentals in Varkala](https://tripbvarkala.com/rentals/): Daily Flex (24 hours), Weekly Value (7 days), Monthly Resident (30 days), and custom long-term plans with domestic/international document requirements and scenic coastal route suggestions.
+
+## Optional
+
+- [Sitemap](https://tripbvarkala.com/sitemap.xml): XML sitemap of all indexable pages and local photography.
+- [Full LLM Reference](https://tripbvarkala.com/llms-full.txt): Detailed schedules, amenities, rental document rules, route suggestions, and FAQs.

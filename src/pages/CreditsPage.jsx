@@ -7,6 +7,7 @@ export default function CreditsPage() {
     title: 'Photo credits | Trip B Varkala',
     desc: 'Sources and licences for temporary photos and video.',
     path: '/credits/',
+    robots: 'noindex, follow',
   });
 
   return (

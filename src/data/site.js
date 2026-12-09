@@ -5,7 +5,7 @@ export const site = {
   whatsapp: '917907332514',
   phone: '+91 79073 32514',
   phoneHref: 'tel:+917907332514',
-  domain: 'https://www.example.com', // PLACEHOLDER: used for SEO tags
+  domain: 'https://tripbvarkala.com',
   email: 'hello@example.com', // PLACEHOLDER
   address: 'Thiruvambadi Rd, Kurakkanni, Varkala, Kerala 695141, India',
   mapsUrl: 'https://maps.app.goo.gl/EwdFF2QYMYo2bZpA9?g_st=aw',

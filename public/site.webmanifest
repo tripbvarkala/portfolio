@@ -1,0 +1,23 @@
+{
+  "name": "Trip B Varkala",
+  "short_name": "Trip B Varkala",
+  "description": "Plan your Varkala trip on WhatsApp: rooms and stays, surfing lessons, scooter and bike rentals, yoga and wellness, and backwater kayaking.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f9fc",
+  "theme_color": "#0b1f3f",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/assets/images/brand/favicon.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/images/brand/logo-full.webp",
+      "sizes": "480x493",
+      "type": "image/webp"
+    }
+  ]
+}

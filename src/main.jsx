@@ -1,10 +1,22 @@
 import { StrictMode } from 'react';
-import { createRoot } from 'react-dom/client';
+import { createRoot, hydrateRoot } from 'react-dom/client';
 import './styles/global.css';
 import App from './App';
 
-createRoot(document.getElementById('root')).render(
+const rootEl = document.getElementById('root');
+const normPath =
+  window.location.pathname === '/'
+    ? '/'
+    : `${window.location.pathname.replace(/\/+$/, '')}/`;
+
+const app = (
   <StrictMode>
     <App />
   </StrictMode>
 );
+
+if (rootEl.hasChildNodes() && rootEl.dataset.route === normPath) {
+  hydrateRoot(rootEl, app);
+} else {
+  createRoot(rootEl).render(app);
+}
