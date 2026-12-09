@@ -199,13 +199,13 @@
       <image:loc>https://tripbvarkala.com/assets/images/gallery/surfers-shore.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tripbvarkala.com/assets/images/why/local-focus.webp</image:loc>
+      <image:loc>https://tripbvarkala.com/assets/images/surfing/surfer-curling-wave.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tripbvarkala.com/assets/images/why/no-online-payment.webp</image:loc>
+      <image:loc>https://tripbvarkala.com/assets/images/surfing/surfer-wave-aerial.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tripbvarkala.com/assets/images/why/your-pace.webp</image:loc>
+      <image:loc>https://tripbvarkala.com/assets/images/surfing/surfer-sunset-shore.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://tripbvarkala.com/assets/images/about/surf-session-band.webp</image:loc>
@@ -214,22 +214,10 @@
       <image:loc>https://tripbvarkala.com/assets/images/why/one-chat.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tripbvarkala.com/assets/images/hero/about.webp</image:loc>
-    </image:image>
-    <image:image>
       <image:loc>https://tripbvarkala.com/assets/images/about/surf-briefing.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://tripbvarkala.com/assets/images/about/beach-yoga-lunge.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tripbvarkala.com/assets/images/surfing/cliff-waves-shore.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tripbvarkala.com/assets/images/surfing/surfboard-on-sand.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tripbvarkala.com/assets/images/surfing/curling-cliff-wave.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://tripbvarkala.com/assets/images/surfing/surfer-riding-wave.jpg</image:loc>
@@ -239,6 +227,15 @@
     </image:image>
     <image:image>
       <image:loc>https://tripbvarkala.com/assets/images/experiences/surfing-beach-popups.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tripbvarkala.com/assets/images/why/local-focus.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tripbvarkala.com/assets/images/why/no-online-payment.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tripbvarkala.com/assets/images/why/your-pace.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -334,7 +331,7 @@
       <image:loc>https://tripbvarkala.com/assets/images/rentals/tvs-jupiter-beach.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tripbvarkala.com/assets/images/gallery/beach-scooter.webp</image:loc>
+      <image:loc>https://tripbvarkala.com/assets/images/rentals/honda-electric-scooter.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://tripbvarkala.com/assets/images/hero/about.webp</image:loc>
@@ -365,6 +362,9 @@
     </image:image>
     <image:image>
       <image:loc>https://tripbvarkala.com/assets/images/places/ponnumthuruthu-island.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tripbvarkala.com/assets/images/rentals/riders-honda-dio.webp</image:loc>
     </image:image>
   </url>
 </urlset>
