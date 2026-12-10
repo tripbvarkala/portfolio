@@ -143,7 +143,7 @@ export default function usePageMotion(containerRef) {
 
       // Eyebrow labels rise in cleanly (and reverse on scroll up).
       $$('.eyebrow').forEach((el) => {
-        if (el.closest('.hero, .modal')) return;
+        if (el.closest('.hero, .hero-full, .modal')) return;
         scrollFrom(
           el,
           { opacity: 0, y: 12, duration: 0.65, ease: 'power3.out', clearProps: 'transform,opacity' },
@@ -229,10 +229,12 @@ export default function usePageMotion(containerRef) {
       const heroFullBrand = $('.hero-full__brand');
       if (heroFullBrand) {
         const chars = $$('.hero-full__char', heroFullBrand);
+        const heroSub = $('.hero-full__sub', heroFull);
         const heroCta = $('.hero-full__cta-wrap', heroFull);
         const heroImg = $('.hero-full__img', heroFull);
         const heroBg = $('.hero-full__bg', heroFull);
         gsap.set(chars, { yPercent: 140, opacity: 0 });
+        if (heroSub) gsap.set(heroSub, { y: 12, opacity: 0 });
         if (heroCta) gsap.set(heroCta, { y: 18, opacity: 0 });
         document.documentElement.classList.remove('hero-anim');
         const heroTl = gsap.timeline({ delay: 0.08 });
@@ -245,6 +247,19 @@ export default function usePageMotion(containerRef) {
             onComplete: () => gsap.set(chars, { clearProps: 'transform,opacity,willChange' }),
           })
           .to(chars, { opacity: 1, duration: 0.44, stagger: 0.032, ease: 'power2.out' }, 0);
+        if (heroSub) {
+          heroTl.to(
+            heroSub,
+            {
+              y: 0,
+              opacity: 1,
+              duration: 0.6,
+              ease: 'power3.out',
+              clearProps: 'transform,opacity',
+            },
+            0.28
+          );
+        }
         if (heroImg) {
           heroTl.fromTo(
             heroImg,

@@ -2,8 +2,8 @@ import { Fragment } from 'react';
 import Icon from './Icon';
 import SmartLink from './SmartLink';
 
-export function Eyebrow({ children }) {
-  return <p className="eyebrow">{children}</p>;
+export function Eyebrow({ children, className = '' }) {
+  return <p className={className ? `eyebrow ${className}` : 'eyebrow'}>{children}</p>;
 }
 
 export function SplitLines({ text, tag: Tag = 'h2', className = 'title', id }) {

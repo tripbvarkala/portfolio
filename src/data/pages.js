@@ -73,6 +73,7 @@ export const homePageData = {
   desc: 'Plan your Varkala trip on WhatsApp: rooms and stays, surfing lessons, scooter and bike rentals, yoga and wellness, and backwater kayaking.',
   heroFull: {
     title: 'Trip B Varkala',
+    subtitle: 'Travel like a local',
     button: 'Explore the Experience',
     href: '#experiences',
     image: '/assets/images/hero/home-hero-desktop.webp',

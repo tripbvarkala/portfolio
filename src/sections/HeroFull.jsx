@@ -4,6 +4,7 @@ import { Pill } from '../components/Primitives';
 
 export default function HeroFull({
   title = 'Trip B Varkala',
+  subtitle = 'Travel like a local',
   button = 'Explore the Experience',
   href = '#experiences',
   image = '/assets/images/hero/home-hero-desktop.webp',
@@ -58,20 +59,23 @@ export default function HeroFull({
             <img className="hero-full__img" src={image} alt={imageAlt} fetchPriority="high" decoding="async" />
           )}
         </div>
-        <h1 className="hero-full__brand-wrap">
-          <SmartLink ref={brandRef} className="hero-full__brand is-split" to={href}>
-            <span className="sr-only">{title}</span>
-            {chars.map((ch, idx) =>
-              ch === ' ' ? (
-                ' '
-              ) : (
-                <span key={idx} className="hero-full__mask" aria-hidden="true">
-                  <span className="hero-full__char">{ch}</span>
-                </span>
-              )
-            )}
-          </SmartLink>
-        </h1>
+        <div className="hero-full__brand-wrap">
+          <h1 className="hero-full__title">
+            <SmartLink ref={brandRef} className="hero-full__brand is-split" to={href}>
+              <span className="sr-only">{title}</span>
+              {chars.map((ch, idx) =>
+                ch === ' ' ? (
+                  ' '
+                ) : (
+                  <span key={idx} className="hero-full__mask" aria-hidden="true">
+                    <span className="hero-full__char">{ch}</span>
+                  </span>
+                )
+              )}
+            </SmartLink>
+          </h1>
+          {subtitle ? <p className="hero-full__sub">{subtitle}</p> : null}
+        </div>
         <div className="hero-full__cta-wrap">
           <Pill label={button} href={href} variant="glass" icon="down" />
         </div>
